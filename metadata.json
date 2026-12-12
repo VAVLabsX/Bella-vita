@@ -1,0 +1,6 @@
+{
+  "name": "BELLA VITA — Italian & Continental Dining",
+  "description": "BELLA VITA: A Taste of Italy, A Touch of Elegance. A curated European Italian and Continental dining showcase crafted by VAVLABSX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
