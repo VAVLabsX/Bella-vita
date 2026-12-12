@@ -1,10 +1,17 @@
+import heroImg from '../assets/images/bella_vita_hero_dining_1797066310015.jpg';
+import interiorImg from '../assets/images/bella_vita_interior_1797066310755.jpg';
+import margheritaImg from '../assets/images/bella_vita_margherita_pizza_1797066310849.jpg';
+import trufflePastaImg from '../assets/images/bella_vita_truffle_pasta_1797066310629.jpg';
+import lasagnaImg from '../assets/images/bella_vita_classic_lasagna_1797066312173.jpg';
+import tiramisuImg from '../assets/images/bella_vita_tiramisu_espresso_1797066311552.jpg';
+
 export const IMAGES = {
-  hero: '/src/assets/images/bella_vita_hero_dining_1797066310015.jpg',
-  interior: '/src/assets/images/bella_vita_interior_1797066310755.jpg',
-  margherita: '/src/assets/images/bella_vita_margherita_pizza_1797066310849.jpg',
-  trufflePasta: '/src/assets/images/bella_vita_truffle_pasta_1797066310629.jpg',
-  lasagna: '/src/assets/images/bella_vita_classic_lasagna_1797066312173.jpg',
-  tiramisu: '/src/assets/images/bella_vita_tiramisu_espresso_1797066311552.jpg',
+  hero: heroImg,
+  interior: interiorImg,
+  margherita: margheritaImg,
+  trufflePasta: trufflePastaImg,
+  lasagna: lasagnaImg,
+  tiramisu: tiramisuImg,
 } as const;
 
 export interface SignatureDish {
